@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36127.28 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FolderWeigher", "FolderWeigher\FolderWeigher.csproj", "{00087B98-3031-483E-9CBE-768834B46449}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Main", "Main\Main.csproj", "{8CA5A157-41D0-4A03-B38E-77F77AA6B295}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00087B98-3031-483E-9CBE-768834B46449}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00087B98-3031-483E-9CBE-768834B46449}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00087B98-3031-483E-9CBE-768834B46449}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00087B98-3031-483E-9CBE-768834B46449}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CA5A157-41D0-4A03-B38E-77F77AA6B295}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CA5A157-41D0-4A03-B38E-77F77AA6B295}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CA5A157-41D0-4A03-B38E-77F77AA6B295}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CA5A157-41D0-4A03-B38E-77F77AA6B295}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {39579079-A088-4FAA-AD54-E8884F7D4AB4}
+	EndGlobalSection
+EndGlobal
